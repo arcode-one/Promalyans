@@ -25,7 +25,7 @@
 
 .logo__mark { width: 36px; height: 36px; flex: none; }
 
-.logo__word { font: 700 20px/1 var(--font-head); letter-spacing: .02em; }
+.logo__word { font: 700 18px/1 var(--font-head); letter-spacing: -.02em; }
 
 .logo__sub {
   font-size: 11px;
